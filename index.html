@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Wholesale Gadjetz – Premium electronics at wholesale prices. Smart watches, earbuds, cameras, gaming gadgets, drones & more." />
+  <title>Wholesale Gadjetz | Premium Tech & Electronics Store</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Outfit:wght@300;400;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="icon" href="images/logo1.jpeg" type="image/jpeg" />
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <header id="navbar">
+    <nav class="nav-container">
+      <a href="#home" class="nav-logo">
+        <img src="images/logo1.jpeg" alt="Wholesale Gadjetz Logo" class="nav-logo-img" />
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#products" class="nav-link">Products</a></li>
+        <li><a href="#deals" class="nav-link">Deals</a></li>
+        <li><a href="#categories" class="nav-link">Categories</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <div class="search-wrap">
+          <input type="text" id="searchInput" class="search-input" placeholder="Search gadgets..." aria-label="Search" />
+          <button class="search-btn" id="searchBtn" aria-label="Search"><i class="fas fa-search"></i></button>
+        </div>
+        <button class="cart-btn" id="cartBtn" aria-label="Shopping Cart">
+          <i class="fas fa-shopping-cart"></i>
+          <span class="cart-badge" id="cartBadge">0</span>
+        </button>
+        <button class="hamburger" id="hamburger" aria-label="Menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <!-- ===== HERO SLIDESHOW ===== -->
+  <section id="home" class="hero">
+    <div class="hero-slider" id="heroSlider">
+
+      <div class="slide active" style="background-image:url('images/hero1.png')">
+        <div class="slide-overlay"></div>
+        <div class="slide-content">
+          <span class="slide-badge">New Arrival 2025</span>
+          <h1 class="slide-title">Latest Smart Gadgets<br><span class="gradient-text">Collection</span></h1>
+          <p class="slide-sub">Discover premium electronics at wholesale prices.</p>
+          <div class="slide-btns">
+            <a href="#products" class="btn-primary">Shop Now <i class="fas fa-arrow-right"></i></a>
+            <a href="#deals" class="btn-outline">Explore Deals</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="slide" style="background-image:url('images/hero2.png')">
+        <div class="slide-overlay"></div>
+        <div class="slide-content">
+          <span class="slide-badge">Best Sellers</span>
+          <h1 class="slide-title">Upgrade Your<br><span class="gradient-text">Tech Lifestyle</span></h1>
+          <p class="slide-sub">Smart watches, earbuds, cameras & more.</p>
+          <div class="slide-btns">
+            <a href="#products" class="btn-primary">Shop Now <i class="fas fa-arrow-right"></i></a>
+            <a href="#deals" class="btn-outline">Explore Deals</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="slide" style="background-image:url('images/hero3.png')">
+        <div class="slide-overlay"></div>
+        <div class="slide-content">
+          <span class="slide-badge">Mega Sale</span>
+          <h1 class="slide-title">Mega Combo<br><span class="gradient-text">Offers</span></h1>
+          <p class="slide-sub">Exclusive deals on electronics and home appliances.</p>
+          <div class="slide-btns">
+            <a href="#products" class="btn-primary">Shop Now <i class="fas fa-arrow-right"></i></a>
+            <a href="#deals" class="btn-outline">Explore Deals</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Slider Controls -->
+    <button class="slider-arrow prev" id="prevSlide" aria-label="Previous"><i class="fas fa-chevron-left"></i></button>
+    <button class="slider-arrow next" id="nextSlide" aria-label="Next"><i class="fas fa-chevron-right"></i></button>
+    <div class="slider-dots" id="sliderDots"></div>
+
+    <!-- Floating Particles -->
+    <div class="hero-particles" id="heroParticles"></div>
+
+    <!-- Floating Shapes -->
+    <div class="floating-shapes">
+      <div class="shape shape-1"></div>
+      <div class="shape shape-2"></div>
+      <div class="shape shape-3"></div>
+    </div>
+  </section>
+
+  <!-- ===== MARQUEE STRIP ===== -->
+  <div class="marquee-strip">
+    <div class="marquee-track">
+      <span><i class="fas fa-bolt"></i> Free Shipping on Orders Above ₹999</span>
+      <span><i class="fas fa-shield-alt"></i> 1-Year Warranty on All Products</span>
+      <span><i class="fas fa-percent"></i> Up to 60% OFF on Wholesale Combos</span>
+      <span><i class="fas fa-headset"></i> 24/7 Customer Support</span>
+      <span><i class="fas fa-undo"></i> 30-Day Easy Returns</span>
+      <span><i class="fas fa-bolt"></i> Free Shipping on Orders Above ₹999</span>
+      <span><i class="fas fa-shield-alt"></i> 1-Year Warranty on All Products</span>
+      <span><i class="fas fa-percent"></i> Up to 60% OFF on Wholesale Combos</span>
+      <span><i class="fas fa-headset"></i> 24/7 Customer Support</span>
+      <span><i class="fas fa-undo"></i> 30-Day Easy Returns</span>
+    </div>
+  </div>
+
+  <!-- ===== FEATURED CATEGORIES ===== -->
+  <section id="categories" class="section categories-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">Browse By</span>
+        <h2 class="section-title">Featured <span class="gradient-text">Categories</span></h2>
+        <p class="section-sub">Explore our wide range of premium tech gadgets</p>
+      </div>
+      <div class="categories-grid">
+
+        <div class="cat-card" data-category="watches">
+          <div class="cat-img-wrap">
+            <img src="images/cat_watch.png" alt="Smart Watches" loading="lazy" />
+            <div class="cat-overlay"></div>
+          </div>
+          <div class="cat-info">
+            <h3>Smart Watches</h3>
+            <span class="cat-count">120+ Products</span>
+          </div>
+          <div class="cat-glow"></div>
+        </div>
+
+        <div class="cat-card" data-category="cameras">
+          <div class="cat-img-wrap">
+            <img src="images/cat_camera.png" alt="Cameras" loading="lazy" />
+            <div class="cat-overlay"></div>
+          </div>
+          <div class="cat-info">
+            <h3>Cameras</h3>
+            <span class="cat-count">85+ Products</span>
+          </div>
+          <div class="cat-glow"></div>
+        </div>
+
+        <div class="cat-card" data-category="headphones">
+          <div class="cat-img-wrap">
+            <img src="images/cat_headphones.png" alt="Headphones" loading="lazy" />
+            <div class="cat-overlay"></div>
+          </div>
+          <div class="cat-info">
+            <h3>Headphones</h3>
+            <span class="cat-count">200+ Products</span>
+          </div>
+          <div class="cat-glow"></div>
+        </div>
+
+        <div class="cat-card cat-gradient-gaming" data-category="gaming">
+          <div class="cat-img-wrap cat-emoji-wrap">
+            <span class="cat-emoji">🎮</span>
+            <div class="cat-overlay"></div>
+          </div>
+          <div class="cat-info">
+            <h3>Gaming</h3>
+            <span class="cat-count">300+ Products</span>
+          </div>
+          <div class="cat-glow"></div>
+        </div>
+
+        <div class="cat-card cat-gradient-drones" data-category="drones">
+          <div class="cat-img-wrap cat-emoji-wrap">
+            <span class="cat-emoji">🚁</span>
+            <div class="cat-overlay"></div>
+          </div>
+          <div class="cat-info">
+            <h3>Drones</h3>
+            <span class="cat-count">45+ Products</span>
+          </div>
+          <div class="cat-glow"></div>
+        </div>
+
+        <div class="cat-card cat-gradient-home" data-category="home">
+          <div class="cat-img-wrap cat-emoji-wrap">
+            <span class="cat-emoji">🏠</span>
+            <div class="cat-overlay"></div>
+          </div>
+          <div class="cat-info">
+            <h3>Home Appliances</h3>
+            <span class="cat-count">160+ Products</span>
+          </div>
+          <div class="cat-glow"></div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== TRENDING PRODUCTS ===== -->
+  <section id="products" class="section products-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">Hot Right Now</span>
+        <h2 class="section-title">Trending <span class="gradient-text">Products</span></h2>
+        <p class="section-sub">Handpicked bestsellers with unbeatable wholesale prices</p>
+      </div>
+      <div class="products-grid" id="productsGrid">
+        <!-- Products injected by JS -->
+      </div>
+      <div class="load-more-wrap">
+        <button class="btn-primary load-more" id="loadMore">Load More Products <i class="fas fa-chevron-down"></i></button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== MEGA DEALS BANNER ===== -->
+  <section id="deals" class="deals-section">
+    <div class="deals-bg-anim"></div>
+    <div class="container deals-inner">
+      <div class="deals-text">
+        <span class="deals-label"><i class="fas fa-fire"></i> Limited Time Offer</span>
+        <h2 class="deals-title">Mega Combo<br><span class="gradient-text">Deals of the Day</span></h2>
+        <p class="deals-sub">Get up to <strong>60% OFF</strong> on selected bundles. Wholesale pricing for everyone!</p>
+        <div class="countdown-wrap">
+          <div class="countdown-box"><span id="cd-hours">00</span><small>Hours</small></div>
+          <div class="countdown-sep">:</div>
+          <div class="countdown-box"><span id="cd-mins">00</span><small>Mins</small></div>
+          <div class="countdown-sep">:</div>
+          <div class="countdown-box"><span id="cd-secs">00</span><small>Secs</small></div>
+        </div>
+        <a href="#products" class="btn-primary">Grab the Deal <i class="fas fa-bolt"></i></a>
+      </div>
+      <div class="deals-cards">
+        <div class="deal-item glass-card">
+          <span class="deal-tag">Bundle #1</span>
+          <div class="deal-emoji">⌚📱🎧</div>
+          <h4>Smart Trio Combo</h4>
+          <p>Watch + Phone + Earbuds</p>
+          <div class="deal-price"><span class="new-price">₹12,999</span><span class="old-price">₹29,999</span></div>
+        </div>
+        <div class="deal-item glass-card featured-deal">
+          <span class="deal-tag hot">🔥 Hot Deal</span>
+          <div class="deal-emoji">📷🚁🎮</div>
+          <h4>Pro Creator Bundle</h4>
+          <p>Camera + Drone + Controller</p>
+          <div class="deal-price"><span class="new-price">₹24,999</span><span class="old-price">₹54,999</span></div>
+        </div>
+        <div class="deal-item glass-card">
+          <span class="deal-tag">Bundle #3</span>
+          <div class="deal-emoji">🏠🔊💡</div>
+          <h4>Smart Home Kit</h4>
+          <p>Speaker + Bulbs + Hub</p>
+          <div class="deal-price"><span class="new-price">₹5,499</span><span class="old-price">₹11,999</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== WHY CHOOSE US ===== -->
+  <section id="about" class="section why-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">Our Promise</span>
+        <h2 class="section-title">Why Choose <span class="gradient-text">Us</span></h2>
+        <p class="section-sub">We deliver premium quality at unbeatable prices</p>
+      </div>
+      <div class="why-grid">
+        <div class="why-card glass-card">
+          <div class="why-icon"><i class="fas fa-shipping-fast"></i></div>
+          <h3>Fast Delivery</h3>
+          <p>Express shipping across India. Get your gadgets within 24–48 hours.</p>
+        </div>
+        <div class="why-card glass-card">
+          <div class="why-icon"><i class="fas fa-certificate"></i></div>
+          <h3>Genuine Products</h3>
+          <p>100% authentic products sourced directly from manufacturers.</p>
+        </div>
+        <div class="why-card glass-card">
+          <div class="why-icon"><i class="fas fa-tags"></i></div>
+          <h3>Wholesale Prices</h3>
+          <p>Unbeatable prices on bulk and individual orders. Save more every time.</p>
+        </div>
+        <div class="why-card glass-card">
+          <div class="why-icon"><i class="fas fa-lock"></i></div>
+          <h3>Secure Payments</h3>
+          <p>Bank-level encryption. Pay with UPI, cards, wallets or COD.</p>
+        </div>
+        <div class="why-card glass-card">
+          <div class="why-icon"><i class="fas fa-headset"></i></div>
+          <h3>24/7 Support</h3>
+          <p>Round-the-clock customer support. We're always here for you.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== TESTIMONIALS ===== -->
+  <section class="section testimonials-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">Happy Customers</span>
+        <h2 class="section-title">What People <span class="gradient-text">Say</span></h2>
+      </div>
+      <div class="testimonials-slider" id="testimonialsSlider">
+        <div class="testimonials-track" id="testimonialsTrack">
+
+          <div class="testi-card glass-card">
+            <div class="testi-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+            <p>"Absolutely love my new smartwatch and earbuds combo! The quality is insane for the price. Will definitely order again from Wholesale Gadjetz!"</p>
+            <div class="testi-user">
+              <div class="testi-avatar" style="background:linear-gradient(135deg,#6366f1,#8b5cf6)">RK</div>
+              <div><strong>Rahul Kumar</strong><small>Mumbai, India</small></div>
+            </div>
+          </div>
+
+          <div class="testi-card glass-card">
+            <div class="testi-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+            <p>"Got the gaming bundle and I'm blown away. Top-notch products, super fast delivery, and excellent packaging. Highly recommend!"</p>
+            <div class="testi-user">
+              <div class="testi-avatar" style="background:linear-gradient(135deg,#0ea5e9,#6366f1)">PS</div>
+              <div><strong>Priya Sharma</strong><small>Delhi, India</small></div>
+            </div>
+          </div>
+
+          <div class="testi-card glass-card">
+            <div class="testi-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i></div>
+            <p>"The drone quality is exceptional. Ordered 5 units for my shop at wholesale rates. Great experience from start to finish."</p>
+            <div class="testi-user">
+              <div class="testi-avatar" style="background:linear-gradient(135deg,#10b981,#0ea5e9)">AM</div>
+              <div><strong>Amit Mehta</strong><small>Bangalore, India</small></div>
+            </div>
+          </div>
+
+          <div class="testi-card glass-card">
+            <div class="testi-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+            <p>"Best platform for wholesale electronics in India. The prices are unmatched and the product quality is certified genuine. 10/10!"</p>
+            <div class="testi-user">
+              <div class="testi-avatar" style="background:linear-gradient(135deg,#f59e0b,#ef4444)">SV</div>
+              <div><strong>Sneha Verma</strong><small>Hyderabad, India</small></div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+      <div class="testi-dots" id="testiDots"></div>
+    </div>
+  </section>
+
+  <!-- ===== NEWSLETTER ===== -->
+  <!-- <section class="newsletter-section">
+    <div class="newsletter-bg"></div>
+    <div class="container newsletter-inner">
+      <div class="newsletter-icon"><i class="fas fa-envelope-open-text"></i></div>
+      <h2>Stay in the <span class="gradient-text">Loop</span></h2>
+      <p>Get exclusive deals, new arrivals, and wholesale offers delivered to your inbox.</p>
+      <form class="newsletter-form" id="newsletterForm" novalidate>
+        <div class="newsletter-input-wrap">
+          <input type="email" id="newsletterEmail" placeholder="Enter your email address" aria-label="Email" required />
+          <button type="submit" class="btn-primary">Subscribe <i class="fas fa-paper-plane"></i></button>
+        </div>
+        <span class="newsletter-msg" id="newsletterMsg"></span>
+      </form>
+    </div>
+  </section> -->
+
+  <!-- ===== FOOTER ===== -->
+  <footer id="contact" class="footer">
+    <div class="footer-glow"></div>
+    <div class="container footer-grid">
+
+      <div class="footer-brand">
+        <a href="#home" class="nav-logo" style="margin-bottom:1rem; display:inline-block;">
+          <img src="images/logo1.jpeg" alt="Wholesale Gadjetz Logo" class="nav-logo-img" />
+        </a>
+        <p>Your one-stop wholesale destination for premium tech and electronics. Quality guaranteed.</p>
+        <div class="social-links">
+          <a href="#" aria-label="Facebook" class="social-btn"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" aria-label="Instagram" class="social-btn"><i class="fab fa-instagram"></i></a>
+          <a href="#" aria-label="Twitter" class="social-btn"><i class="fab fa-twitter"></i></a>
+          <a href="#" aria-label="YouTube" class="social-btn"><i class="fab fa-youtube"></i></a>
+          <a href="#" aria-label="WhatsApp" class="social-btn"><i class="fab fa-whatsapp"></i></a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#products">Products</a></li>
+          <li><a href="#deals">Deals</a></li>
+          <li><a href="#categories">Categories</a></li>
+          <li><a href="#about">About Us</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Categories</h4>
+        <ul>
+          <li><a href="#">Smart Watches</a></li>
+          <li><a href="#">Earbuds & Headphones</a></li>
+          <li><a href="#">Cameras</a></li>
+          <li><a href="#">Gaming Gadgets</a></li>
+          <li><a href="#">Drones</a></li>
+          <li><a href="#">Home Appliances</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Contact Us</h4>
+        <ul class="contact-list">
+          <li><i class="fas fa-map-marker-alt"></i> 42, Tech Market, Mumbai – 400001</li>
+          <li><i class="fas fa-phone"></i> +91 98765 43210</li>
+          <li><i class="fas fa-envelope"></i> support@wholesalegadjetz.in</li>
+          <li><i class="fas fa-clock"></i> Mon–Sat: 9AM – 8PM</li>
+        </ul>
+      </div>
+
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 <strong>Wholesale Gadjetz</strong>. All rights reserved. Made with <i class="fas fa-heart" style="color:#ef4444"></i> in India.</p>
+    </div>
+  </footer>
+
+  <!-- Cart Sidebar -->
+  <div class="cart-overlay" id="cartOverlay"></div>
+  <aside class="cart-sidebar" id="cartSidebar">
+    <div class="cart-header">
+      <h3><i class="fas fa-shopping-cart"></i> Your Cart</h3>
+      <button class="cart-close" id="cartClose"><i class="fas fa-times"></i></button>
+    </div>
+    <div class="cart-items" id="cartItems"><p class="cart-empty">Your cart is empty.</p></div>
+    <div class="cart-footer">
+      <div class="cart-total"><span>Total:</span><strong id="cartTotal">₹0</strong></div>
+      <button class="btn-primary checkout-btn">Checkout <i class="fas fa-arrow-right"></i></button>
+    </div>
+  </aside>
+
+  <!-- Back to Top -->
+  <button class="back-top" id="backTop" aria-label="Back to top"><i class="fas fa-chevron-up"></i></button>
+
+  <script src="script.js"></script>
+</body>
+</html>
